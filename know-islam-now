@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لتكون عبداً لله | To Be a Servant of Allah | Pour être un serviteur d'Allah</title>
+    <!-- ربط ملف التصميم وملف الجافا سكريبت -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>طريقك إلى الإسلام | Your Path to Islam | Votre chemin vers l'Islam</h1>
+    <nav>
+        <a href="#arabic" onclick="switchLang('ar')">العربية</a>
+        <a href="#english" onclick="switchLang('en')">English</a>
+        <a href="#french" onclick="switchLang('fr')">Français</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- القسم العربي -->
+    <section id="arabic" class="lang-section rtl" dir="rtl">
+        <h2>1. الغاية من الخلق وإثبات وحدانية الله</h2>
+        <p>لقد حدد الخالق العظيم الغاية الأساسية لوجودنا في هذا الكون بوضوح تام في كتابه الكريم:</p>
+        
+        <div class="quran-verse">
+            "وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ" <br> <span style="font-size: 1rem; color: #555;">[سورة الذاريات: 56]</span>
+        </div>
+
+        <p><strong>تفسير الآية:</strong> يخبرنا الله سبحانه وتعالى أنه لم يخلق الجن والإنس عبثاً ولا لطلب رزق منهم، وإنما خلقهم لغاية عظيمة وهي عبادته وحده لا شريك له. والعبادة في الإسلام ليست مجرد شعائر، بل هي خضوع تام لله وطاعة لأوامره وتعمير للأرض بالخير وفقاً لمنهجه، مما يحقق للعبد الطمأنينة في الدنيا والنجاة في الآخرة.</p>
+
+        <div class="proof-box">
+            <p><strong>براهين الوحدانية والقدرة المطلقة:</strong></p>
+            <ul>
+                <li><strong>لا إله إلا الله وحده لا شريك له:</strong> لو كان في الكون أكثر من إله لفسد واختل نظامه بسبب تنازع الإرادات، قال الله تعالى: <em>"لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا"</em>.</li>
+                <li><strong>له الملك وله الحمد:</strong> هو المالك الحقيقي لكل ذرة في هذا الوجود، وكل ما فيه يسبح بحمده وينقاد لأمره طوعاً أو كرهاً.</li>
+                <li><strong>يحيي ويميت:</strong> إن سر الحياة والموت معجزة لا يقدر عليها أحد إلا الخالق. هو الذي يهب الحياة من العدم، وهو الذي يطويها حين يشاء.</li>
+                <li><strong>على كل شيء قدير:</strong> لا يعجزه شيء في الأرض ولا في السماء، وقدرته مطلقة لا تحدها القوانين المادية التي خلقها هو سبحانه.</li>
+            </ul>
+        </div>
+
+        <h2>2. ابحث عن القرآن الكريم</h2>
+        <p>القرآن الكريم هو كلام الله المعجز، ورسالته الأخيرة الموجهة إلى البشرية جمعاء لترشدهم إلى طريق السعادة في الدنيا والآخرة.</p>
+        <p><strong>اقرأ وتعلّم وتدبّر:</strong> يمكنك البدء بقراءة ترجمة معاني القرآن وتفسيره عبر مصادر موثوقة عالمياً.</p>
+        <a href="https://quran.com" target="_blank" class="btn">تصفح القرآن الكريم وتراجمه</a>
+
+        <h2>3. أركان الإسلام الخمسة</h2>
+        <p>بني الإسلام على خمسة أركان أساسية تشكل حياة المسلم العبادية والأخلاقية:</p>
+        <ul class="pillars-list">
+            <li><strong>الشهادتان:</strong> نطق شهادة أن لا إله إلا الله وأن محمداً رسول الله باللسان والتصديق بها بالقلب.</li>
+            <li><strong>إقامة الصلاة:</strong> أداء الصلوات الخمس المفروضة في اليوم والليلة، وهي صلة مباشرة بين العبد وربّه.</li>
+            <li><strong>إيتاء الزكاة:</strong> نسبة محددة (2.5%) تؤخذ من مال الأغنياء الفائض سنوياً لتعطى للفقراء والمحتاجين تكافلاً.</li>
+            <li><strong>صوم رمضان:</strong> الإمساك عن الطعام والشراب والشهوات من طلوع الفجر إلى غروب الشمس طيلة شهر رمضان تهذيباً للنفس.</li>
+            <li><strong>حج البيت:</strong> زيارة مكة المكرمة وأداء مناسك الحج مرة واحدة في العمر لمن استطاع إليه سبيلاً مالياً وبدنياً.</li>
+        </ul>
+
+        <h2>4. أسئلة شائعة وعقائدية حول الإسلام</h2>
+        <div class="faq-item">
+            <div class="faq-question">س: من هو الله في الإسلام؟ وهل يختلف عن إله الأديان الأخرى؟</div>
+            <div class="faq-answer">ج: الله هو الخالق الواحد الأحد، الذي لم يلد ولم يولد ولم يكن له كفواً أحد. هو إله نوح، وإبراهيم، وموسى، وعيسى، ومحمد (عليهم السلام). ليس للإسلام إله خاص، بل "الله" هو الاسم العربي لخالق الكون المستحق وحده للعبادة.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">س: ما هو موقف الإسلام من الأنبياء والرسل السابقين مثل موسى وعيسى (المسيح)؟</div>
+            <div class="faq-answer">ج: الإيمان بجميع الأنبياء ورسالاتهم السابقة هو ركن أساسي في الإسلام. المسلم يحب ويحترم موسى وعيسى عليهما السلام، ويؤمن بأن عيسى هو عبد الله ورسوله وليس إلهاً ولا ابناً لله.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">س: كيف يغفر الله الذنوب السابقة بعد نطق الشهادتين؟</div>
+            <div class="faq-answer">ج: القاعدة في الإسلام أن "الإسلام يَجُبُّ ما قبله"؛ أي أن دخولك في الإسلام بصدق ونطقك للشهادتين يمحو جميع الذنوب والخطايا التي ارتكبتها في حياتك السابقة تماماً، وتبدأ صفحة جديدة بيضاء ناصعة.</div>
+        </div>
+
+        <h2>5. معنى الشهادتين لدخول الإسلام</h2>
+        <p>الدخول في الإسلام لا يحتاج إلى طقوس معقدة، بل هو إقرار واعتراف يغير مجرى حياتك:</p>
+        <ul>
+            <li><strong>أشهد أن لا إله إلا الله:</strong> إقرار بأنه لا يوجد مستحق للعبادة بحق إلا الله وحده.</li>
+            <li><strong>وأشهد أن محمداً رسول الله:</strong> إقرار بأن النبي محمد هو خاتم المرسلين يوحى إليه من ربه.</li>
+        </ul>
+
+        <h2>6. قرر الآن واشهد لله بالتوحيد</h2>
+        <p>إذا امتلأ قلبك باليقين، ووجدت في الإسلام الحق، فلا تؤجل القرار. قل بنطق قلبك ولسانك:</p>
+        <div class="shahada-box">
+            <p class="shahada-text">"أشهد أن لا إله إلا الله، وأشهد أن محمداً رسول الله"</p>
+        </div>
+        <p>بقولك هذه الكلمات صدقاً، تصبح عبداً لله ومسلماً، وتبدأ صفحة جديدة بيضاء في حياتك غُفرت فيها كل ذنوبك السابقة.</p>
+    </section>
+
+    <!-- English Section -->
+    <section id="english" class="lang-section ltr" dir="ltr">
+        <h2>1. The Purpose of Creation & Proof of the Oneness of Allah</h2>
+        <p>The Almighty Creator clearly defined the ultimate purpose of our existence in the Holy Quran:</p>
+
+        <div class="quran-verse">
+            "And I did not create the jinn and mankind except to worship Me." <br> <span style="font-size: 1rem; color: #555;">[Quran, 51:56]</span>
+        </div>
+
+        <p><strong>Explanation of the Verse:</strong> Allah informs us that He did not create creation in vain, nor does He need sustenance from them. Rather, He created them for a grand purpose: to worship Him alone without any partners. In Islam, worship is not limited to rituals; it encompasses total submission to God, obeying His commands, and establishing goodness on Earth according to His guidance. This yields inner peace in this life and salvation in the Hereafter.</p>
+
+        <div class="proof-box">
+            <p><strong>Evidences of Monotheism and Absolute Power:</strong></p>
+            <ul>
+                <li><strong>There is no deity worthy of worship except Allah, alone without any partner:</strong> If there were multiple gods, their conflicting wills would destroy the universe. As Allah states: <em>"Had there been within the heavens and earth gods besides Allah, they both would have been ruined."</em></li>
+                <li><strong>To Him belongs all Dominion and Praise:</strong> He is the absolute Owner of every atom in existence. Everything praises Him and submits to His divine decree.</li>
+                <li><strong>He gives Life and causes Death:</strong> The secret of life and death is a miracle belonging solely to the Creator. He grants existence from nothingness and takes it back whenever He wills.</li>
+                <li><strong>He is Powerful over all things:</strong> Nothing in the heavens or the earth can escape or challenge His capability. His power is limitless.</li>
+            </ul>
+        </div>
+
+        <h2>2. Search for the Holy Quran</h2>
+        <p>The Holy Quran is the literal, miraculous word of God, and His final message sent to all humanity to guide them to happiness in this life and the next.</p>
+        <p><strong>Read, learn, and ponder:</strong> You can start exploring the translation and explanation of the Quran from trusted worldwide sources.</p>
+        <a href="https://quran.com" target="_blank" class="btn">Read & Listen to the Holy Quran</a>
+
+        <h2>3. The Five Pillars of Islam</h2>
+        <p>Islam is built upon five core acts of worship that shape a Muslim's spiritual and moral life:</p>
+        <ul class="pillars-list">
+            <li><strong>The Testimony of Faith (Shahada):</strong> Sincerely declaring that there is no God but Allah and Muhammad is His messenger.</li>
+            <li><strong>Prayer (Salah):</strong> Performing the five compulsory daily prayers, maintaining a direct connection with the Creator.</li>
+            <li><strong>Charity (Zakat):</strong> Giving a small fixed percentage (2.5%) of one's accumulated wealth annually to the poor and needy.</li>
+            <li><strong>Fasting (Sawm):</strong> Abstaining from food, drink, and worldly desires from dawn to sunset during the holy month of Ramadan.</li>
+            <li><strong>Pilgrimage (Hajj):</strong> Journeying to the holy city of Mecca once in a lifetime for those who are physically and financially able.</li>
+        </ul>
+
+        <h2>4. Frequently Asked and Creedal Questions (FAQ)</h2>
+        <div class="faq-item">
+            <div class="faq-question">Q: Who is Allah in Islam? Is He different from the God of other religions?</div>
+            <div class="faq-answer">A: Allah is the One and Only Creator, who neither begets nor is born, and there is none like unto Him. "Allah" is simply the Arabic word for the sole Creator of the universe who alone deserves worship.</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">Q: What is the Islamic view of previous Prophets like Moses and Jesus?</div>
+:root { 
+    --primary: #0f5132; 
+    --dark: #1f2937; 
+    --light: #f9fafb; 
+    --text: #374151; 
+}
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: var(--light); 
+    color: var(--text); 
+    line-height: 1.8; 
+    margin: 0; 
+    padding: 0; 
+}
+header { 
+    background-color: var(--primary); 
+    color: white; 
+    padding: 30px 20px; 
+    text-align: center; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+}
+header h1 { 
+    margin: 0 0 15px 0; 
+    font-size: 1.8rem; 
+}
+nav a { 
+    color: white; 
+    margin: 0 15px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    font-size: 1.1rem; 
+    border-bottom: 2px solid transparent; 
+    padding-bottom: 5px; 
+    cursor: pointer;
+}nav a:hover { 
+    border-color: white; 
+}
+.container { 
+    max-width: 900px; 
+    margin: 40px auto; 
+    padding: 20px; 
+}
+.lang-section { 
+    background: white; 
+    border-radius: 12px; 
+    padding: 40px; 
+    margin-bottom: 50px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+    display: none; 
+}
+.lang-section.active {
+    display: block;
+}
+.rtl { 
+    text-align: right; 
+}
+.ltr { 
+    text-align: left; 
+    font-family: 'Segoe UI', Arial, sans-serif; 
+}
+h2 { 
+    color: var(--primary); 
+    border-bottom: 2px solid #e8f5e9; 
+    padding-bottom: 10px; 
+    margin-top: 30px; 
+}.quran-verse { 
+    background-color: #f1f8e9; 
+    border-right: 6px solid var(--primary); 
+    border-left: 6px solid var(--primary); 
+    padding: 20px; 
+    text-align: center; 
+    font-size: 1.4rem; 
+    font-weight: bold; 
+    color: #1b5e20; 
+    margin: 20px 0; 
+    border-radius: 4px; 
+}
+.shahada-box { 
+    background-color: #e8f5e9; 
+    padding: 25px; 
+    border-radius: 8px; 
+    text-align: center; 
+    margin: 30px 0; 
+}
+.rtl .shahada-box { 
+    border-right: 6px solid var(--primary); 
+}
+.ltr .shahada-box { 
+    border-left: 6px solid var(--primary); 
+}
+.shahada-text { 
+    font-size: 1.6rem; 
+    font-weight: bold; 
+    color: var(--primary); 
+    margin: 0; 
+}
+.btn { 
+    display: inline-block; 
+    background: var(--primary); 
+    color: white; 
+    padding: 12px 25px; 
+    text-decoration: none; 
+    border-radius: 6px; 
+    margin-top: 15px; 
+    font-weight: bold; 
+    transition: background 0.3s; 
+}
+.btn:hover { 
+    background: #0a3622; 
+}
+.pillars-list { 
+    background: #f3f4f6; 
+    padding: 25px 40px; 
+    border-radius: 8px; 
+    list-style-type: square; 
+}
+.pillars-list li { 
+    margin-bottom: 12px; 
+}
+.faq-item { 
+    background: #f9fafb; 
+    border: 1px solid #e5e7eb; 
+    padding: 20px; 
+    margin-bottom: 15px; 
+    border-radius: 8px; 
+}
+.faq-question { 
+    font-weight: bold; 
+    color: var(--primary); 
+    margin-bottom: 8px; 
+    font-size: 1.1rem; 
+}
+.faq-answer { 
+    text-align: justify; 
+}
+.proof-box { 
+    background-color: #f0fdf4; 
+    border: 1px dashed var(--primary); 
+    padding: 20px; 
+    border-radius: 8px; 
+    margin: 20px 0; 
+}
+html { 
+    scroll-behavior: smooth; 
+}
+
+
